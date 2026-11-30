@@ -1,0 +1,10 @@
+/docs/life_prompt.md
+/docs/bench-bringup.md
+/docs/thanksgiving.md
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+/analysis/workspace_sweep/*.html
+/analysis/workspace_sweep/*.gif
