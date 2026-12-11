@@ -2,7 +2,7 @@
 
 Control and analysis of an experimental tabletop 3-RRUR parallel mechanism designed for roll, pitch, yaw, and vertical translation. The [kinematics analysis](analysis/) covers forward and inverse kinematics and the reachable workspace.
 
-Two MyActuator RMD-L-4015 actuators have been individually addressed on a shared 1 Mbit/s Classical CAN bus from a Raspberry Pi 4B using SocketCAN. Full-platform motion has not yet been validated.
+Four MyActuator RMD-L-4015 actuators are mounted on the top base and electrically connected, two per Classical CAN channel. The shafts are not coupled to the mechanism; full-platform motion has not been tested. See the [bench bring-up log](bench-bringup.md) for the wiring and how to identify each node’s SocketCAN interface at startup.
 
 ## Hardware / CAD
 
